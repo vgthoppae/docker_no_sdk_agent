@@ -4,8 +4,8 @@ from botocore.exceptions import ClientError
 client = boto3.client('bedrock-agentcore-control', region_name='us-east-1')
 
 AGENT_NAME = 'docker_no_sdk_agent'
-CONTAINER_URI = '770382975654.dkr.ecr.us-east-1.amazonaws.com/docker-no-sdk-agent:latest'
-ROLE_ARN = 'arn:aws:iam::770382975654:role/TypescriptExecutionRole'
+CONTAINER_URI = 'XXXXXXXXXXXX.dkr.ecr.us-east-1.amazonaws.com/docker-no-sdk-agent:latest'
+ROLE_ARN = 'arn:aws:iam::XXXXXXXXXXXX:role/TypescriptExecutionRole'
 
 artifact = {'containerConfiguration': {'containerUri': CONTAINER_URI}}
 network = {"networkMode": "PUBLIC"}

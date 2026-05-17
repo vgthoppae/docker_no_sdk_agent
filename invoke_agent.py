@@ -9,7 +9,7 @@ payload = json.dumps({
 
 
 response = agent_core_client.invoke_agent_runtime(
-    agentRuntimeArn='arn:aws:bedrock-agentcore:us-east-1:770382975654:runtime/docker_no_sdk_agent-UcvbdO7eWN',
+    agentRuntimeArn='arn:aws:bedrock-agentcore:us-east-1:XXXXXXXXXXXX:runtime/docker_no_sdk_agent-UcvbdO7eWN',
     runtimeSessionId=f'vg-session-{uuid.uuid4().hex}',  # unique per invocation
     payload=payload,
     qualifier="DEFAULT"
