@@ -1,0 +1,13 @@
+[project]
+name = "docker-no-sdk-agent"
+version = "0.1.0"
+description = "Simple Agent using no agentcore sdk and deployed with docker"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.1",
+    "httpx>=0.28.1",
+    "pydantic>=2.13.4",
+    "strands-agents>=1.40.0",
+    "uvicorn[standard]>=0.47.0",
+]
